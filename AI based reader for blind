@@ -1,0 +1,16 @@
+import pyttsx3
+
+# Initialize the TTS engine
+engine = pyttsx3.init()
+
+# Set the speech rate
+engine.setProperty('rate', 150)
+
+# Read out the text
+def read_text(text):
+    engine.say(text)
+    engine.runAndWait()
+
+# Example usage
+text = "Hello, world!"
+read_text(text)
